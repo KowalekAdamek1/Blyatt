@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autofurtka",
+  "version": "${version}",
+  "name": "AutoFurtka + AutoPlant",
+  "description": "AutoFurtka with configurable melon/seed planting helper.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autofurtka.AutoFurtkaClient"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
